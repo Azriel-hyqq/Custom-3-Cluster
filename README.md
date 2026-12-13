@@ -1,2 +1,7 @@
 # Custom-3-Cluster
-Only From x6853 (Infinix) 
+you need apk dtb editor
+import your ofox.img 
+select template
+and apply and save
+flash at vendor_boot
+done
